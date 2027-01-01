@@ -31,3 +31,11 @@ Native chess game with a CPU opponent and local two-player mode.
 Исходники, ресурсы, тесты и сценарии сборки находятся в репозитории. Смотри исходные README и build-скрипты. Для проверки файлов Releases используй SHA256SUMS.txt.
 
 Платформенные bindings: [m0tral/MiWatchNativeApps](https://github.com/m0tral/MiWatchNativeApps) (MIT, уведомление об авторских правах сохранено в исходном каталоге). Другие сторонние лицензии сохранены там, где они применяются. Названия Xiaomi, TikTok, Telegram, Groq и Mac используются только для описания совместимости.
+
+## Изменения / What’s new
+
+Первый релиз: собственный шахматный движок, режим на двоих и соперник CPU, нативный интерфейс и установщик .face. Запуск подтверждён на браслете.
+
+Initial release: legal chess engine, local two-player and CPU modes, native UI and .face installer. Launch confirmed on the watch.
+
+[CHANGELOG](CHANGELOG.md)
